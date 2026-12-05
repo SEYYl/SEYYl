@@ -5,10 +5,9 @@
 
 <br/>
 
-<!-- 打字机动画 -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=7C6AFF&center=true&vCenter=true&width=560&lines=后端开发+·+Backend+Developer;全栈探索+·+Full+Stack+Explorer;开源爱好者+·+Open+Source+Enthusiast;用代码写情书+·+Code+for+the+Future" alt="Typing" />
-
-<br/>
+<!-- 个人定位：原生 HTML，避免外部打字机服务失效 -->
+<h3>后端开发 · 全栈探索 · 开源爱好者</h3>
+<p><em>代码是写给未来的情书。</em></p>
 
 <!-- 快捷链接 -->
 <p>
@@ -19,47 +18,23 @@
 
 </div>
 
-<br/>
-
 ---
 
 ## 👤 关于我
 
-<table>
-<tr>
-<td width="60%">
+你好，我是 **南与（Nan Yu）**。正在学习计算机基础与各类技术栈，喜欢折腾个人项目、探索开源世界。
 
-```yaml
-🪪 昵称    : 南与 (Nan Yu)
-📍 坐标    : 随机漂泊中 🌍
-🎯 方向    : 后端开发 / 全栈探索
-📖 状态    : 学习计算机基础 & 各类技术栈
-🔭 当前    : 打磨个人项目，探索开源世界
-💬 格言    : "代码是写给未来的情书"
-```
-
-</td>
-<td width="40%">
+- **探索方向：** 后端开发 / 全栈开发
+- **近期关注：** 个人项目与开源技术
+- **坐标：** 随机漂泊中 🌍
 
 <div align="center">
 
-<!-- 访客计数器 · 紫色渐变呼应顶部横幅（laobi 颜色需 %23 前缀） -->
 <img src="https://visitor-badge.laobi.icu/badge?page_id=SEYYl.SEYYl&left_color=%232d1b69&right_color=%237C6AFF&left_text=%F0%9F%91%80%20%E8%AE%BF%E5%AE%A2" />
-<br/><br/>
-<!-- shields.io 实时数据 -->
 <img src="https://img.shields.io/github/followers/SEYYl?color=7C6AFF&label=%F0%9F%91%A5%20%E5%85%B3%E6%B3%A8%E8%80%85&style=flat-square&logo=github" />
-<br/><br/>
 <img src="https://img.shields.io/github/stars/SEYYl?color=FF6B6B&label=%E2%AD%90%20%E6%80%BB%E8%8E%B7%E6%98%9F&style=flat-square&logo=github" />
-<br/><br/>
-<img src="https://img.shields.io/github/repos/SEYYl?color=44CC11&label=%F0%9F%93%A6%20%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93&style=flat-square&logo=github" />
 
 </div>
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 ---
 
@@ -75,8 +50,6 @@
 
 </div>
 
-<br/>
-
 ---
 
 ## 📊 GitHub 数据
@@ -84,19 +57,10 @@
 <div align="center">
 
 <!-- 自建统计卡片 · jsDelivr CDN 加速 · 每 6 小时自动更新 · ?v=1 强制 camo 重新缓存 -->
-<img src="https://cdn.jsdelivr.net/gh/SEYYl/SEYYl@main/.github/stats/stats-card.svg?v=1" width="49%" />
-<img src="https://cdn.jsdelivr.net/gh/SEYYl/SEYYl@main/.github/stats/top-langs.svg?v=1" width="49%" />
-
-<br/><br/>
-
-<!-- shields.io 实时数据，国内可加载 -->
-<img src="https://img.shields.io/github/followers/SEYYl?color=7C6AFF&label=%F0%9F%91%A5%20%E5%85%B3%E6%B3%A8%E8%80%85&style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/github/stars/SEYYl?color=FF6B6B&label=%E2%AD%90%20%E6%80%BB%E8%8E%B7%E6%98%9F&style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/github/repos/SEYYl?color=44CC11&label=%F0%9F%93%A6%20%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93&style=for-the-badge&logo=github" />
+<img src="https://cdn.jsdelivr.net/gh/SEYYl/SEYYl@main/.github/stats/stats-card.svg?v=1" alt="GitHub 统计" width="49%" />
+<img src="https://cdn.jsdelivr.net/gh/SEYYl/SEYYl@main/.github/stats/top-langs.svg?v=1" alt="常用语言" width="49%" />
 
 </div>
-
-<br/>
 
 ---
 
@@ -105,11 +69,9 @@
 <div align="center">
 
 <!-- 自建里程碑卡片 · jsDelivr CDN 加速 · 随数据增长自动前进 -->
-<img src="https://cdn.jsdelivr.net/gh/SEYYl/SEYYl@main/.github/stats/achievements.svg?v=1" width="90%" />
+<img src="https://cdn.jsdelivr.net/gh/SEYYl/SEYYl@main/.github/stats/achievements.svg?v=1" alt="里程碑进度" width="90%" />
 
 </div>
-
-<br/>
 
 ---
 
@@ -147,11 +109,9 @@
 
 </div>
 
-<br/>
-
 ---
 
-## 🚀 项目
+## 🚀 项目作品
 
 <div align="center">
 
@@ -168,8 +128,6 @@
 | [boringbay](https://github.com/SEYYl/boringbay) | 🥱 无聊湾 | `Rust` | 🔧 Fork |
 
 </div>
-
-<br/>
 
 ---
 
