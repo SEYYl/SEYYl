@@ -111,23 +111,31 @@
 
 ---
 
-## 🚀 项目作品
+## 🚀 个人作品
 
-<div align="center">
+| 项目 | 简介 | 技术栈 |
+|:---|:---|:---|
+| [Murmur](https://github.com/SEYYl/murmur) | 自托管 ASMR 音视频平台，支持异步转码、多存储与社区功能 | Python · FastAPI · JS |
+| [Markdownify](https://github.com/SEYYl/Markdownify) | HTML / URL / 纯文本转 Markdown，支持批量转换与 PWA | Python · Flask · JS |
+| [Nanyu Card](https://github.com/SEYYl/nanyu-card) | 支持后台编辑和容器化部署的个人数字名片 | Vue 3 · TypeScript · Express |
+| [Astro Homepage](https://github.com/SEYYl/astro-homepage) | 支持 SSR 和 Docker 部署的个人主页模板 | Astro · Node.js |
 
-| 项目 | 描述 | 技术栈 | 状态 |
-|:---|:---|:---|:---:|
-| [**Markdownify**](https://github.com/SEYYl/Markdownify) | 🌐 在线 HTML/URL/纯文本 → Markdown 工具，实时转换 · PWA 离线可用 | `Python` `Flask` `JS` | ✅ 原创 |
-| [**murmur**](https://github.com/SEYYl/murmur) | 🌙 优雅的 ASMR 音频视频自托管平台，异步转码 · 社区功能 | `Python` `FastAPI` `JS` | ✅ 原创 |
-| [**nanyu-card**](https://github.com/SEYYl/nanyu-card) | 💳 个人数字名片，前后端分离 · 后台在线编辑 · Docker 一键部署 | `Vue 3` `Node.js` `TS` | ✅ 原创 |
-| [**astro-homepage**](https://github.com/SEYYl/astro-homepage) | 🏠 简洁个人主页模板，Astro 5 SSR · Docker / 1Panel 部署 | `Astro` `Node.js` | ✅ 原创 |
-| [hexo_blog](https://github.com/SEYYl/hexo_blog) | 📝 Hexo 技术博客，Solitude 主题 · Cloudflare Pages 部署 | `Hexo` `JavaScript` | 🔄 维护中 |
-| [PixPro](https://github.com/SEYYl/PixPro) | 🖼️ 高效图床，集成图片压缩 · 后台瀑布流管理 | `PHP` | 🔧 Fork |
-| [mao_nav](https://github.com/SEYYl/mao_nav) | 🧭 极简导航站 | `Vue` | 🔧 Fork |
-| [CloudFlare-ImgBed](https://github.com/SEYYl/CloudFlare-ImgBed) | ☁️ 基于 Cloudflare 的开源文件托管方案 | `JavaScript` | 🔧 Fork |
-| [boringbay](https://github.com/SEYYl/boringbay) | 🥱 无聊湾 | `Rust` | 🔧 Fork |
+## 🌱 开源实践
 
-</div>
+| 项目 | 简介 |
+|:---|:---|
+| [KEYGME.COM](https://github.com/SEYYl/keygme.com) · [网站](https://keygme.com) | 基于 uwu.cat 改造的 ASCII 动态个人主页 |
+| [CF-Server-Monitor](https://github.com/SEYYl/CF-Server-Monitor) | Cloudflare Workers 服务器监控与告警 |
+| [CloudFlare-ImgBed](https://github.com/SEYYl/CloudFlare-ImgBed) | 自托管图床与文件管理 |
+| [PixPro](https://github.com/SEYYl/PixPro) | 图片上传、压缩与多种存储方式 |
+| [mao_nav](https://github.com/SEYYl/mao_nav) | Vue 个人导航站 |
+| [boringbay](https://github.com/SEYYl/boringbay) | 无聊湾，个人网站交流项目 |
+
+## 📝 个人站点
+
+- [个人主页](https://nanyu.xin)
+- [技术博客](https://blog.nanyu.xin) · [博客仓库](https://github.com/SEYYl/hexo_blog)
+- [全部公开仓库](https://github.com/SEYYl?tab=repositories)
 
 ---
 
